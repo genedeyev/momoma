@@ -1,0 +1,115 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$brand": "The RWA Brief",
+  "$option": "almanac",
+  "$direction": "Ink + Cinnabar — FT Weekend / Bloomberg Businessweek / Monocle lineage",
+  "$status": "v1 draft — not yet board-confirmed (MOM-56)",
+  "$predecessor": "MOM-35 v0 tokens.json",
+
+  "color": {
+    "brand": {
+      "ink":      { "value": "#0E1116", "type": "color", "description": "Very dark warm graphite. NOT navy. Replaces v0 brand.ink #0B2545." },
+      "cinnabar": { "value": "#C44424", "type": "color", "description": "Saturated rusty red-orange — the single hot accent. Used on issue strap, pull-quote rule, highlighted tranche." },
+      "salmon":   { "value": "#F4D9C5", "type": "color", "description": "Distinctive issue-masthead field. The FT-pink homage transposed warmer; nobody else in the RWA space prints on a paper colour." }
+    },
+    "surface": {
+      "page":    { "value": "#FAF6EE", "type": "color", "description": "Ivory paper field for body and book interior." },
+      "issue-field": { "value": "#F4D9C5", "type": "color", "description": "Salmon background reserved for masthead, issue cards, and pull-quote panels." },
+      "subtle":  { "value": "#F0EBDF", "type": "color", "description": "Light ivory for secondary callouts." },
+      "inverted":{ "value": "#0E1116", "type": "color" }
+    },
+    "ink": {
+      "primary":   { "value": "#0E1116", "type": "color" },
+      "secondary": { "value": "#3a352d", "type": "color" },
+      "muted":     { "value": "#797469", "type": "color" }
+    },
+    "rule": {
+      "hairline": { "value": "#0E1116", "type": "color", "description": "Editorial hairline (0.4–0.5pt)." },
+      "soft":     { "value": "#1F4339", "type": "color", "description": "Forest hairline (0.3pt) — softer divider, not grey." }
+    },
+    "semantic": {
+      "issuer-anchor": { "value": "#0E1116", "type": "color", "description": "Issuer mentions: ink italic + hairline rule." },
+      "risk":          { "value": "#8C2F39", "type": "color", "description": "Brick — risk callout, regulator alert. AAA on ivory." },
+      "yield":         { "value": "#1F4339", "type": "color", "description": "Forest — yield, decided, stable. AAA on ivory." },
+      "citation":      { "value": "#635D52", "type": "color", "description": "Source rows, inline citations." },
+      "callout":       { "value": "#F4D9C5", "type": "color", "description": "Issue masthead / pull-quote field — salmon." },
+      "divider":       { "value": "#1F4339", "type": "color" }
+    }
+  },
+
+  "typography": {
+    "$proposed-license": "Commercial Type (commercialtype.com) — premium commercial, ~$2.2–4.0K USD per family pack for a single-brand publication.",
+    "$render-standins":  "Didot (display) · Iowan Old Style (text) · DIN Alternate (UI) · Courier New (mono)",
+    "fontFamily": {
+      "display": { "value": ["Schnyder S",      "Didot", "Bodoni 72", "Times New Roman", "serif"], "type": "fontFamily" },
+      "text":    { "value": ["Lyon Text",       "Iowan Old Style", "Charter", "Times New Roman", "serif"], "type": "fontFamily" },
+      "ui":      { "value": ["Atlas Grotesk",   "DIN Alternate", "Helvetica Neue", "Arial", "sans-serif"], "type": "fontFamily" },
+      "mono":    { "value": ["Atlas Typewriter","Courier New", "Menlo", "monospace"], "type": "fontFamily" }
+    },
+    "weight": {
+      "regular":  { "value": 400, "type": "fontWeight" },
+      "medium":   { "value": 500, "type": "fontWeight" },
+      "bold":     { "value": 700, "type": "fontWeight" }
+    },
+    "size": {
+      "masthead":   { "value": "36pt",  "type": "fontSize" },
+      "h1":         { "value": "28pt",  "type": "fontSize" },
+      "h2":         { "value": "20pt",  "type": "fontSize" },
+      "h3":         { "value": "14pt",  "type": "fontSize" },
+      "h4":         { "value": "11pt",  "type": "fontSize" },
+      "body":       { "value": "10.5pt","type": "fontSize" },
+      "caption":    { "value": "8.5pt", "type": "fontSize" },
+      "microcaps":  { "value": "7pt",   "type": "fontSize" }
+    },
+    "leading": {
+      "body":     { "value": 1.55, "type": "lineHeight" },
+      "display":  { "value": 1.05, "type": "lineHeight" }
+    },
+    "numerics": {
+      "lining":   { "value": "lining-nums proportional-nums", "type": "fontFeatureSettings" },
+      "tabular":  { "value": "lining-nums tabular-nums",      "type": "fontFeatureSettings", "description": "Mandatory for charts, cap-stack, tables." }
+    },
+    "italic-policy": "Italic reserved for named issuers, true emphasis, citations. Body upright."
+  },
+
+  "spacing": { "scale": [0, 4, 8, 12, 16, 24, 32, 48, 64, 96, 128] },
+  "radius":  { "sm": "0px", "md": "0px", "lg": "2px", "pill": "999px",
+               "$note": "Almanac is an editorial register — corners are square by default." },
+
+  "rule": { "hairline-pt": 0.4, "soft-pt": 0.3 },
+
+  "motif": {
+    "cap-stack": {
+      "construction": "solid block construction, ink fill on debt with knocked-out ivory text, ivory open fill on equity, cinnabar fill on tokenized tranche only",
+      "highlight-on": "tokenized tranche only",
+      "iconography":  "solid + flat, single cinnabar accent, no gradients"
+    }
+  },
+
+  "delta-vs-v0": {
+    "carries": [
+      "Lane B cap-stack motif (locked at MOM-35 rev 4)",
+      "Spacing scale (4pt baseline)",
+      "Italic-as-policy: named issuers + citations only"
+    ],
+    "changes": [
+      "color.brand.ink #0B2545 (navy) → #0E1116 (very dark warm graphite, no blue cast)",
+      "color.surface.page #FAFAF7 → #FAF6EE (ivory, warmer)",
+      "color.brand.gold #8B6A22 → color.brand.cinnabar #C44424 (single hot accent, replacing the antique-gold register)",
+      "typography.display Source Serif 4 → Schnyder S Bold (Commercial Type, commercial)",
+      "typography.text   Source Serif 4 → Lyon Text (Commercial Type, commercial)",
+      "typography.ui     Inter           → Atlas Grotesk (Commercial Type, commercial)",
+      "typography.mono   JetBrains Mono  → Atlas Typewriter (Commercial Type, commercial)",
+      "radius — square by default (0/0/2 instead of 2/4/8)"
+    ],
+    "new": [
+      "color.brand.salmon (#F4D9C5) — distinctive issue-masthead field, no v0 equivalent",
+      "color.surface.issue-field — alias of salmon, semantic role",
+      "color.semantic.callout = salmon (was 'subtle' cream in v0)"
+    ],
+    "retired": [
+      "color.brand.indigo (no secondary cool mark in Almanac)",
+      "color.brand.gold (replaced by cinnabar)"
+    ]
+  }
+}

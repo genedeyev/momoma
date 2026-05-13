@@ -1,0 +1,119 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$brand": "The RWA Brief",
+  "$option": "counsel",
+  "$direction": "Graphite + Gilt — McKinsey/Brookfield/Stripe-Press lineage",
+  "$status": "v1 draft — not yet board-confirmed (MOM-56)",
+  "$predecessor": "MOM-35 v0 tokens.json",
+
+  "color": {
+    "brand": {
+      "graphite": { "value": "#1A1A1A", "type": "color", "description": "Primary ink — replaces v0 brand.ink #0B2545 (rejected as 'default Claude navy')." },
+      "gilt":     { "value": "#B08D3C", "type": "color", "description": "Burnished antique gold accent. Single-accent rule: never on body, only on rules, drop caps, highlighted tranche." },
+      "indigo":   { "value": null, "type": "color", "description": "RETIRED from v0. No secondary cool mark in Counsel; the only blue-adjacent cue is graphite." }
+    },
+    "surface": {
+      "page":    { "value": "#F5F1E8", "type": "color", "description": "Warm cream paper field — replaces v0 #FAFAF7. Used for digest, web hero, book interior, sidebar background base." },
+      "subtle":  { "value": "#EDE6D6", "type": "color", "description": "Sidebar / worked-example callout — paper +6% darker." },
+      "inverted":{ "value": "#1A1A1A", "type": "color", "description": "Deep field for Lane B cover spine and wherever the v0 navy was used." }
+    },
+    "ink": {
+      "primary":   { "value": "#1A1A1A", "type": "color" },
+      "secondary": { "value": "#403c34", "type": "color", "description": "Body de-emphasis (footnotes, captions)." },
+      "muted":     { "value": "#6B6357", "type": "color", "description": "Citation / source-line / metadata." }
+    },
+    "rule": {
+      "hairline": { "value": "#1A1A1A", "type": "color", "description": "Editorial hairline (0.4–0.5pt)." },
+      "divider":  { "value": "#B8B0A0", "type": "color", "description": "Warm soft divider (0.3pt) on cream." }
+    },
+    "semantic": {
+      "issuer-anchor": { "value": "#1A1A1A", "type": "color", "description": "Issuer mentions: graphite italic + hairline rule." },
+      "risk":          { "value": "#6F1D1B", "type": "color", "description": "Oxblood — risk callout, regulator alert. AAA on cream." },
+      "yield":         { "value": "#1D4D3F", "type": "color", "description": "Forest — yield, decided, stable. AAA on cream." },
+      "citation":      { "value": "#6B6357", "type": "color", "description": "Source rows, inline citations." },
+      "callout":       { "value": "#EDE6D6", "type": "color", "description": "Worked-example sidebar background." },
+      "divider":       { "value": "#B8B0A0", "type": "color" }
+    }
+  },
+
+  "typography": {
+    "$proposed-license": "Klim Type Foundry (klim.co.nz) — premium commercial, ~$1.8–2.4K USD per family pack for a single-brand publication.",
+    "$render-standins":  "Hoefler Text (display) · Charter (text) · Helvetica Neue (UI) · Menlo (mono)",
+    "fontFamily": {
+      "display": { "value": ["Tiempos Headline", "Hoefler Text", "New York", "Times New Roman", "serif"], "type": "fontFamily" },
+      "text":    { "value": ["Tiempos Text",     "Charter", "Iowan Old Style", "Times New Roman", "serif"], "type": "fontFamily" },
+      "ui":      { "value": ["National 2",       "Helvetica Neue", "SF Pro Display", "Helvetica", "Arial", "sans-serif"], "type": "fontFamily" },
+      "mono":    { "value": ["National 2 Mono",  "Menlo", "Courier New", "monospace"], "type": "fontFamily" }
+    },
+    "weight": {
+      "regular":  { "value": 400, "type": "fontWeight" },
+      "medium":   { "value": 500, "type": "fontWeight" },
+      "semibold": { "value": 600, "type": "fontWeight" }
+    },
+    "size": {
+      "masthead":      { "value": "36pt", "type": "fontSize", "description": "Digest masthead wordmark; book title page." },
+      "h1":            { "value": "28pt", "type": "fontSize" },
+      "h2":            { "value": "20pt", "type": "fontSize" },
+      "h3":            { "value": "14pt", "type": "fontSize" },
+      "h4":            { "value": "11pt", "type": "fontSize" },
+      "body":          { "value": "10.5pt", "type": "fontSize" },
+      "caption":       { "value": "8.5pt",  "type": "fontSize" },
+      "microcaps":     { "value": "7pt",    "type": "fontSize", "description": "Tracked small-caps labels (Tiempos Headline) and UI micros (National 2)." }
+    },
+    "leading": {
+      "body":     { "value": 1.55, "type": "lineHeight" },
+      "display":  { "value": 1.10, "type": "lineHeight" },
+      "tight":    { "value": 1.00, "type": "lineHeight" }
+    },
+    "numerics": {
+      "lining":   { "value": "lining-nums proportional-nums",  "type": "fontFeatureSettings", "description": "Display + body running text." },
+      "tabular":  { "value": "lining-nums tabular-nums",       "type": "fontFeatureSettings", "description": "All charts, tables, cap-stack amounts. Mandatory." },
+      "oldstyle": { "value": "oldstyle-nums proportional-nums","type": "fontFeatureSettings", "description": "Reserved for footnote numerals if needed." }
+    },
+    "italic-policy": "Italic is reserved for named issuers, true emphasis, and citations. Body and bullets are upright."
+  },
+
+  "spacing": { "scale": [0, 4, 8, 12, 16, 24, 32, 48, 64, 96, 128] },
+
+  "radius": { "sm": "2px", "md": "4px", "lg": "8px", "pill": "999px" },
+
+  "rule": {
+    "hairline-pt": 0.4,
+    "soft-pt":     0.3
+  },
+
+  "motif": {
+    "cap-stack": {
+      "construction": "hairline (0.3–0.5pt) tranches, cream fills, single gilt accent on highlighted tranche",
+      "highlight-on": "tokenized tranche only",
+      "iconography":  "hairline-only, no fills, no soft shadow"
+    }
+  },
+
+  "delta-vs-v0": {
+    "carries": [
+      "Lane B cap-stack motif (locked at MOM-35 rev 4)",
+      "Spacing scale (4pt baseline, named steps 0..10)",
+      "Radius scale (mostly square, sm/md/lg, pill reserved for tags)",
+      "Italic-as-policy: named issuers + citations only"
+    ],
+    "changes": [
+      "color.brand.ink #0B2545 (navy) → color.brand.graphite #1A1A1A",
+      "color.surface.page #FAFAF7 → #F5F1E8 (warmer cream)",
+      "color.brand.gold #8B6A22 → color.brand.gilt #B08D3C (slightly warmer, slightly higher contrast)",
+      "typography.display Source Serif 4 → Tiempos Headline (Klim, commercial)",
+      "typography.text   Source Serif 4 → Tiempos Text (Klim, commercial)",
+      "typography.ui     Inter           → National 2 (Klim, commercial)",
+      "typography.mono   JetBrains Mono  → National 2 Mono (Klim, commercial)"
+    ],
+    "new": [
+      "color.semantic.issuer-anchor (was implicit in v0)",
+      "color.semantic.callout (was 'surface.subtle' in v0; renamed for clarity)",
+      "rule.hairline-pt + rule.soft-pt explicit pt values (v0 left these to the renderer)",
+      "typography.italic-policy as a first-class field"
+    ],
+    "retired": [
+      "color.brand.indigo (no secondary cool mark in Counsel)"
+    ]
+  }
+}

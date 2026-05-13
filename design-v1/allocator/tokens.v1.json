@@ -1,0 +1,120 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$brand": "The RWA Brief",
+  "$option": "allocator",
+  "$direction": "Deep Teal + Bronze — Apollo Insights / Brookfield IR / Blackstone Insights lineage",
+  "$status": "v1 draft — not yet board-confirmed (MOM-56)",
+  "$predecessor": "MOM-35 v0 tokens.json",
+
+  "color": {
+    "brand": {
+      "teal":   { "value": "#0F3D3E", "type": "color", "description": "Distinctive deep teal-green. NOT navy. Replaces v0 brand.ink #0B2545." },
+      "bronze": { "value": "#92571F", "type": "color", "description": "Dark warm bronze — single accent for charts, token tranche, rules." },
+      "olive":  { "value": "#87702A", "type": "color", "description": "Sister-of-bronze; yield-positive accent, used only when bronze is reserved for the new tranche." }
+    },
+    "surface": {
+      "page":     { "value": "#F4EFE6", "type": "color", "description": "Warm bone paper field for body and book interior." },
+      "subtle":   { "value": "#E8E0D0", "type": "color", "description": "Sidebar / worked-example callout — paper +6%." },
+      "inverted": { "value": "#0F3D3E", "type": "color", "description": "Deep teal field for digest masthead, IR-cover register, book spine." }
+    },
+    "ink": {
+      "primary":   { "value": "#1B1A18", "type": "color", "description": "Body ink — warm, no blue cast." },
+      "secondary": { "value": "#3A3833", "type": "color" },
+      "muted":     { "value": "#6E6657", "type": "color" }
+    },
+    "rule": {
+      "hairline": { "value": "#0F3D3E", "type": "color", "description": "Editorial hairline (0.4–0.5pt) — teal, not grey." },
+      "soft":     { "value": "#C4B89E", "type": "color", "description": "Soft warm divider (0.3pt)." }
+    },
+    "semantic": {
+      "issuer-anchor": { "value": "#0F3D3E", "type": "color", "description": "Issuer mentions: deep teal italic + bronze underline." },
+      "risk":          { "value": "#6E1D1F", "type": "color", "description": "Oxblood — risk callout. AAA on bone." },
+      "yield":         { "value": "#87702A", "type": "color", "description": "Olive — positive delta, yield. Sister of bronze; AA at all sizes on bone." },
+      "citation":      { "value": "#4A4842", "type": "color" },
+      "callout":       { "value": "#E8E0D0", "type": "color" },
+      "divider":       { "value": "#C4B89E", "type": "color" }
+    }
+  },
+
+  "typography": {
+    "$proposed-license": "Grilli Type (grillitype.com) — premium commercial, ~$1.0–2.0K USD per family pack for a single-brand publication. Mono open (JetBrains Mono, SIL OFL).",
+    "$render-standins":  "Big Caslon (display) · Charter (text) · Avenir Next (UI) · Menlo (mono)",
+    "fontFamily": {
+      "display":    { "value": ["GT Sectra",   "Big Caslon", "Hoefler Text", "Times New Roman", "serif"], "type": "fontFamily" },
+      "text":       { "value": ["GT Alpina",   "Charter", "Iowan Old Style", "Times New Roman", "serif"], "type": "fontFamily" },
+      "ui":         { "value": ["GT America",  "Avenir Next", "Helvetica Neue", "Helvetica", "Arial", "sans-serif"], "type": "fontFamily" },
+      "ui-tabular": { "value": ["GT America Compressed", "Avenir Next Condensed", "Helvetica Neue Condensed", "sans-serif"], "type": "fontFamily", "description": "Reserved for chart labels and table headers." },
+      "mono":       { "value": ["JetBrains Mono", "Menlo", "Courier New", "monospace"], "type": "fontFamily" }
+    },
+    "weight": {
+      "regular":  { "value": 400, "type": "fontWeight" },
+      "medium":   { "value": 500, "type": "fontWeight" },
+      "semibold": { "value": 600, "type": "fontWeight" }
+    },
+    "size": {
+      "masthead":   { "value": "36pt",  "type": "fontSize" },
+      "h1":         { "value": "28pt",  "type": "fontSize" },
+      "h2":         { "value": "20pt",  "type": "fontSize" },
+      "h3":         { "value": "14pt",  "type": "fontSize" },
+      "h4":         { "value": "11pt",  "type": "fontSize" },
+      "body":       { "value": "10.5pt","type": "fontSize" },
+      "caption":    { "value": "8.5pt", "type": "fontSize" },
+      "microcaps":  { "value": "7pt",   "type": "fontSize" }
+    },
+    "leading": {
+      "body":     { "value": 1.55, "type": "lineHeight" },
+      "display":  { "value": 1.10, "type": "lineHeight" }
+    },
+    "numerics": {
+      "lining":  { "value": "lining-nums proportional-nums", "type": "fontFeatureSettings" },
+      "tabular": { "value": "lining-nums tabular-nums",      "type": "fontFeatureSettings", "description": "Mandatory in charts, IR tables, cap-stack." }
+    },
+    "italic-policy": "Italic reserved for named issuers, true emphasis, citations. Body upright."
+  },
+
+  "spacing": { "scale": [0, 4, 8, 12, 16, 24, 32, 48, 64, 96, 128] },
+
+  "radius": { "sm": "2px", "md": "4px", "lg": "8px", "pill": "999px" },
+
+  "rule": { "hairline-pt": 0.4, "soft-pt": 0.3 },
+
+  "motif": {
+    "cap-stack": {
+      "construction": "block construction with subtle teal-to-tinted-teal depth, bone open fill on common equity, bronze fill on tokenized tranche only",
+      "highlight-on": "tokenized tranche only",
+      "iconography":  "outlined glyphs in teal hairline; bronze fills reserved for highlights"
+    },
+    "chart": {
+      "axis":    "teal hairline (0.4pt)",
+      "primary": "teal block",
+      "highlight":"bronze block",
+      "labels":  "GT America Compressed · tabular figures"
+    }
+  },
+
+  "delta-vs-v0": {
+    "carries": [
+      "Lane B cap-stack motif (locked at MOM-35 rev 4)",
+      "Spacing scale (4pt baseline)",
+      "Radius scale (sm 2 / md 4 / lg 8, pill reserved for tags)",
+      "Italic-as-policy: named issuers + citations only"
+    ],
+    "changes": [
+      "color.brand.ink #0B2545 (navy) → color.brand.teal #0F3D3E",
+      "color.surface.page #FAFAF7 → #F4EFE6 (warmer bone)",
+      "color.brand.gold #8B6A22 → color.brand.bronze #92571F (darker, warmer, more institutional)",
+      "typography.display Source Serif 4 → GT Sectra (Grilli Type, commercial)",
+      "typography.text   Source Serif 4 → GT Alpina (Grilli Type, commercial)",
+      "typography.ui     Inter           → GT America Standard (Grilli Type, commercial)",
+      "typography — adds ui-tabular variant (GT America Compressed) for chart labels"
+    ],
+    "new": [
+      "color.brand.olive (yield-positive sister of bronze)",
+      "color.semantic.issuer-anchor (deep teal italic + bronze underline)",
+      "motif.chart — first-class chart treatment block (axis/primary/highlight/labels)"
+    ],
+    "retired": [
+      "color.brand.indigo (no secondary cool mark — teal is the singular cool)"
+    ]
+  }
+}
